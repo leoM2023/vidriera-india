@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bolsos y manteles artesanales traídos directamente de India. Piezas únicas de block printing y matelasseado.">
+<title>Kantha · Bolsos y Manteles de India</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #FAF6ED;              /* crema papel */
+  --card: #FFFFFF;
+  --ink: #1E2A47;             /* azul índigo profundo */
+  --ink-soft: #4A5878;
+  --accent: #B8341E;          /* rojo cinabrio/cadmio */
+  --accent-soft: #E8A090;
+  --line: #D9CDB4;            /* beige tostado para hairlines */
+  --whatsapp: #25D366;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --radius: 4px;
+  --maxw: 1200px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.5;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+
+/* ============ SIGNATURE: KANTHA STITCH ============ */
+/* Línea de puntada corrida tradicional india */
+.kantha {
+  height: 8px;
+  width: 100%;
+  background-image:
+    linear-gradient(to right,
+      var(--ink) 0, var(--ink) 14px,
+      transparent 14px, transparent 22px);
+  background-size: 22px 100%;
+  background-repeat: repeat-x;
+  background-position: center;
+  opacity: 0.85;
+}
+
+.kantha--accent {
+  background-image:
+    linear-gradient(to right,
+      var(--accent) 0, var(--accent) 14px,
+      transparent 14px, transparent 22px);
+}
+
+/* ============ HEADER / HERO ============ */
+header {
+  padding: 32px 24px 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.brand-eyebrow {
+  font-family: var(--font-body);
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+
+.brand-logo {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(48px, 10vw, 96px);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  font-variation-settings: "SOFT" 30;
+}
+
+.brand-logo .accent {
+  color: var(--accent);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.brand-tagline {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-style: italic;
+  font-size: clamp(16px, 2.4vw, 22px);
+  color: var(--ink-soft);
+  margin-top: 8px;
+  max-width: 640px;
+  line-height: 1.35;
+}
+
+.brand-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px dashed var(--line);
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.brand-meta strong {
+  display: block;
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+/* ============ SECTIONS ============ */
+main {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+section {
+  padding: 64px 0 32px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.section-number {
+  font-family: var(--font-display);
+  font-size: 13px;
+  color: var(--accent);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  font-variation-settings: "SOFT" 20;
+}
+
+.section-count {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--ink-soft);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding-bottom: 4px;
+}
+
+/* ============ GRID ============ */
+.grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+
+/* ============ CARD ============ */
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  transition: transform 200ms ease, box-shadow 200ms ease;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(30, 42, 71, 0.08);
+}
+
+.card-media {
+  position: relative;
+  overflow: hidden;
+  background: #F5EFE6;
+}
+
+.carousel-shell {
+  position: relative;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 400ms ease;
+}
+
+.carousel-slide {
+  min-width: 100%;
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  transition: transform 400ms ease;
+}
+
+.grid--manteles .carousel-slide img {
+  aspect-ratio: 3 / 4;
+}
+
+.card:hover .carousel-slide img {
+  transform: scale(1.02);
+}
+
+.carousel-control {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.92);
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(30, 42, 71, 0.12);
+  opacity: 0;
+  transition: opacity 200ms ease, transform 200ms ease;
+  z-index: 2;
+}
+
+.carousel-control:hover {
+  transform: translateY(-50%) scale(1.04);
+}
+
+.carousel-control--prev {
+  left: 10px;
+}
+
+.carousel-control--next {
+  right: 10px;
+}
+
+.carousel-shell[data-count="1"] .carousel-control,
+.carousel-shell[data-count="1"] .carousel-dots {
+  display: none;
+}
+
+.card:hover .carousel-control {
+  opacity: 1;
+}
+
+.carousel-dots {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+  z-index: 2;
+}
+
+.carousel-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  background: rgba(255,255,255,0.8);
+  box-shadow: 0 1px 3px rgba(30, 42, 71, 0.18);
+  cursor: pointer;
+}
+
+.carousel-dot.is-active {
+  background: var(--accent);
+  transform: scale(1.15);
+}
+
+.card-body {
+  padding: 20px 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border-top: 1px dashed var(--line);
+}
+
+.card-name {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.card-desc {
+  font-size: 13px;
+  color: var(--ink-soft);
+  line-height: 1.4;
+}
+
+.card-price {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--accent);
+  margin-top: 12px;
+  font-variation-settings: "SOFT" 10;
+}
+
+.card-cta {
+  margin: 12px 20px 20px;
+  padding: 12px 16px;
+  background: var(--ink);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+  transition: background 150ms ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.card-cta:hover {
+  background: var(--accent);
+}
+
+.card-cta svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* ============ FOOTER ============ */
+footer {
+  margin-top: 80px;
+  padding: 48px 24px 40px;
+  background: var(--ink);
+  color: rgba(255,255,255,0.85);
+}
+
+.footer-inner {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer-logo {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 32px;
+  color: white;
+  font-variation-settings: "SOFT" 30;
+}
+
+.footer-logo .accent { color: var(--accent-soft); font-style: italic; font-weight: 400; }
+
+.footer-text {
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 560px;
+}
+
+.footer-contact {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.footer-contact a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 18px;
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 150ms ease, border-color 150ms ease;
+}
+
+.footer-contact a:hover {
+  background: rgba(255,255,255,0.08);
+  border-color: rgba(255,255,255,0.6);
+}
+
+.footer-fine {
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px dashed rgba(255,255,255,0.15);
+}
+
+/* ============ WHATSAPP FLOATING ============ */
+.wa-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--whatsapp);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+  z-index: 100;
+  transition: transform 200ms ease;
+}
+
+.wa-float:hover {
+  transform: scale(1.08);
+}
+
+.wa-float svg {
+  width: 28px;
+  height: 28px;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 480px) {
+  header { padding: 24px 20px 16px; }
+  main { padding: 0 16px; }
+  .grid { gap: 16px; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+  .card-body { padding: 14px 14px 10px; }
+  .card-name { font-size: 16px; }
+  .card-price { font-size: 18px; margin-top: 8px; }
+  .card-cta { margin: 10px 14px 14px; padding: 10px 12px; font-size: 13px; }
+  section { padding: 40px 0 20px; }
+  .section-head { margin-bottom: 24px; gap: 12px; }
+  .brand-meta { gap: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+</style>
+</head>
+<body>
+
+<!-- =========== HEADER =========== -->
+<header>
+  <div class="header-inner">
+    <span class="brand-eyebrow">Artesanias importadas desde Jaipur</span>
+    <h1 class="brand-logo">TU<span class="accent">·</span>MARCA</h1>
+    <p class="brand-tagline">
+      Bolsos matelasseados y manteles artesanales, con estampas de block printing tradicional.
+      Piezas únicas hechas a mano — cada una es distinta.
+    </p>
+    <div class="brand-meta">
+      <div>
+        <strong>Envíos</strong>
+        A todo el país por correo
+      </div>
+      <div>
+        <strong>Pagos</strong>
+        Transferencia · Efectivo · MP
+      </div>
+      <div>
+        <strong>Consultas</strong>
+        Por WhatsApp
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="kantha" aria-hidden="true" style="margin-top:0;"></div>
+
+<!-- =========== MAIN =========== -->
+<main>
+
+  <!-- BOLSOS -->
+  <section id="bolsos">
+    <div class="section-head">
+      <span class="section-number">01</span>
+      <h2 class="section-title">Bolsos</h2>
+      <span class="section-count">11 modelos</span>
+    </div>
+
+    <div class="grid grid--bolsos">
+      <article class="card">
+        <div class="card-media">
+          <img src="img/bolsos/Bolso-Palmeras1.png" alt="Bolso Palmeras" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Bolso Palmeras</h3>
+          <p class="card-desc">Rayas azul añil con palmeras en amarillo y verde oliva. Aprox. 40×40 cm.</p>
+          <span class="card-price">$45.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Bolso Palmeras">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+      <article class="card">
+        <div class="card-media">
+          <img src="img/bolsos/Bolso-%20Kala1.jpeg" alt="Bolso Kala" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Bolso Kala</h3>
+          <p class="card-desc">Un bolso amplio y versátil, inspirado en la belleza de los jardines y la tradición floral de la India. Su delicado estampado y diseño ligero lo convierten en el complemento perfecto para acompañarte con estilo todos los días.. Aprox. 40×40 cm.</p>
+          <span class="card-price">$45.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Bolso Kala">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+      <article class="card">
+        <div class="card-media">
+          <img src="img/bolsos/Gulzar1.jpeg" alt="Gulzar" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Gulzar</h3>
+          <p class="card-desc">Haciendo honor a su nombre, que significa "jardín de flores", este bolso artesanal importado de la India destaca por su vibrante y alegre diseño textil. Confeccionado a mano con técnicas tradicionales de acolchado, es una pieza espaciosa, resistente y llena de la vitalidad y el color de la cultura hindú. Aprox. 40×40 cm.</p>
+          <span class="card-price">$45.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Gulzar">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Consultar por WhatsApp
+       </a>
+      </article>
+     <article class="card">
+        <div class="card-media">
+          <img src="img/bolsos/Laksmi2.jpeg" alt="Bolso Laksmi" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Bolso Laksmi</h3>
+          <p class="card-desc"> Importado de la India y elaborado a mano. Su vibrante diseño floral en tonos rojos rinde homenaje a la diosa de la fortuna y la vitalidad. Una pieza artesanal con técnica Kantha, amplia, resistente y llena de energía positiva para tu día a día. Aprox. 40×40 cm.</p>
+          <span class="card-price">$45.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Bolso Laksmi">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+  <article class="card">
+        <div class="card-media">
+          <img src="img/bolsos/Pakshi1.jpeg" alt="Bolso Pakshi" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Bolso Pakshi</h3>
+          <p class="card-desc">Arte y naturaleza en perfecto equilibrio. Este bolso artesanal importado de la India destaca por su detallado estampado de aves y frutos sobre un acolchado tradicional hecho a mano. Una pieza con gran capacidad, resistente y con un diseño narrativo que celebra la rica biodiversidad y la tradición textil de la cultura hindú. Aprox. 40×40 cm.</p>
+          <span class="card-price">$45.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Bolso Pakshi">
+           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+  <article class="card">
+        <div class="card-media">
+          <img src="img/bolsos/Shakti2.jpeg" alt="Bolso Shakti" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Bolso Shakti</h3>
+          <p class="card-desc">Fuerza, color y tradición. Confeccionado artesanalmente en la India, este bolso combina la resistencia del bordado a mano con el poder del color rojo hindú. El accesorio perfecto, amplio y con identidad propia, para acompañar tu ritmo.. Aprox. 40×40 cm.</p>
+          <span class="card-price">$45.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Bolso Shakti">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+       <article class="card">
+
+        <div class="card-media">
+          <img src="img/bolsos/Nila1.jpeg" alt="Bolso Flor Hawaii" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Bolso Nila</h3>
+          <p class="card-desc">Elegancia y serenidad en cada costura. Este bolso artesanal importado de la India destaca por su delicado patrón floral en tonos azules sobre fondo blanco. Elaborado a mano con un acolchado tradicional y detalles texturizados, ofrece un diseño fresco, amplio y sofisticado, ideal para quienes buscan autenticidad y calma en su día a día. Aprox. 40×40 cm.</p>
+          <span class="card-price">$45.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Bolso Nila">
+           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+      <article class="card">
+
+        <div class="card-media">
+          <img src="img/bolsos/Rojo -Flor Hawaii 1.png" alt="Bolso Flor Hawaii" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Bolso Japa</h3>
+          <p class="card-desc">Un puente entre dos mundos. Este bolso artesanal importado de la India fusiona el vibrante color rojo hindú con el exótico estampado de la flor de hibisco. Elaborado a mano con técnicas de acolchado tradicional, es una pieza amplia, resistente y llena de frescura tropical y misticismo.. Aprox. 40×40 cm.</p>
+          <span class="card-price">$45.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Bolso Japa">
+           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+       <article class="card">
+        <div class="card-media">
+          <img src="img/bolsos/Gul1.jpeg" alt="Gul" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Gul</h3>
+          <p class="card-desc">Un bolso fresco y femenino, inspirado en la belleza de las flores y la esencia artesanal de la India. Aprox. 40×40 cm.</p>
+          <span class="card-price">$45.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Gul">
+         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+
+    
+
+      <article class="card">
+        <div class="card-media">
+          <img src="img/bolsos/Indigo2.jpeg" alt="Bolso Indigo" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Bolso Indigo</h3>
+          <p class="card-desc">Esencia textil en su máxima expresión. Este bolso artesanal importado de la India rinde tributo al histórico tinte azul con una cautivadora combinación de patrones geométricos y tradicionales. Confeccionado a mano con costuras acolchadas, es una pieza sumamente espaciosa y resistente, ideal para quienes buscan un estilo clásico, versátil y con carácter cultural. Aprox. 40×40 cm.</p>
+          <span class="card-price">$45.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Bolso Indigo">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+      <article class="card">
+        <div class="card-media">
+          <img src="img/bolsos/Kanya2.jpeg" alt="Bolso Kanya" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Bolso Kanya</h3>
+          <p class="card-desc"> Un bolso que transmite sofisticación y el carácter clásico y pulido que aporta la combinación del blanco y negro.  Tradición textil en clave contemporánea. Bolso artesanal importado de la India, diseñado con un llamativo patrón floral de alto contraste. Su confección acolchada y cosida a mano garantiza durabilidad, ligereza y un amplio espacio interior, convirtiéndose en una pieza única que equilibra a la perfección modernidad y herencia hindú.Aprox. 40×40 cm.</p>
+          <span class="card-price">$45.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Bolso Kanya">
+         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+      <article class="card">
+        <div class="card-media">
+          <img src="img/bolsos/Meena2.jpeg" alt="Meena" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Meena</h3>
+          <p class="card-desc">En la mitología hindú, Meena simboliza la fluidez, la gracia y la vida acuática, lo que encaja de forma ideal con la frescura de los tonos celestes y la suavidad del diseño.Frescura y ligereza en una pieza única. Este bolso artesanal importado de la India cautiva con su sutil y armonioso patrón en tonos azul celeste y blanco. Confeccionado a mano con un acolchado tradicional texturizado, ofrece un diseño sumamente amplio y cómodo, ideal para quienes buscan un accesorio con un aire fresco, relajado y lleno de identidad étnica. Aprox. 40×40 cm.</p>
+          <span class="card-price">$45.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Meena">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+      <article class="card">
+        <div class="card-media">
+          <img src="img/bolsos/Akash2.jpeg" alt="Akash" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Akash</h3>
+          <p class="card-desc">Inspirado en la serenidad del cielo hindú. Este bolso artesanal destaca por su fino entramado botánico en tonalidades azules sobre fondo claro. Su estructura acolchada y cosida a mano proporciona una gran resistencia y espacio interior, convirtiéndose en el complemento perfecto, fresco y versátil, para acompañar tu rutina diaria. Aprox. 40×40 cm.</p>
+          <span class="card-price">$45.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Akash">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+   <article class="card">
+        <div class="card-media">
+          <img src="img/bolsos/Baigan2.jpeg" alt="Baigan" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Baigan</h3>
+          <p class="card-desc">El morado es un color que evoca realeza, espiritualidad y transformación. En hindi, los tonos morados intensos se asocian con la calidez y la riqueza de su paleta tradicional.  Misticismo y elegancia en cada detalle. Este bolso artesanal importado de la India destaca por su sofisticado patrón botánico en un vibrante tono morado sobre fondo claro. Diseñado a mano con un acolchado tradicional y laterales a rayas en contraste, ofrece un estilo refinado, amplio y resistente, ideal para quienes buscan marcar la diferencia con un accesorio único. Aprox. 40×40 cm.</p>
+          <span class="card-price">$45.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Baigan">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+
+      
+
+    </div>
+  </section>
+
+  <div class="kantha kantha--accent" aria-hidden="true"></div>
+
+  <!-- MANTELES -->
+  <section id="manteles">
+    <div class="section-head">
+      <span class="section-number">02</span>
+      <h2 class="section-title">Manteles</h2>
+      <span class="section-count">7 modelos</span>
+    </div>
+
+    <div class="grid grid--manteles">
+
+      <article class="card">
+        <div class="card-media">
+          <img src="img/manteles/mantel_azul_turquesa.jpg" alt="Mantel Loto Turquesa" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Mantel Loto Turquesa</h3>
+          <p class="card-desc">Mandala central con elefantes bordeados. Aprox. 210×140 cm.</p>
+          <span class="card-price">$40.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Mantel Loto Turquesa">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+      <article class="card">
+        <div class="card-media">
+          <img src="img/manteles/mantel_azul_naranja.jpg" alt="Mantel Elefantes" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Mantel Elefantes</h3>
+          <p class="card-desc">Círculos concéntricos con elefantes tejidos en naranja. Aprox. 210×140 cm.</p>
+          <span class="card-price">$40.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Mantel Elefantes">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+      <article class="card">
+        <div class="card-media">
+          <img src="img/manteles/mantel_rojo_mandala.jpg" alt="Mantel Rubí" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Mantel Rubí</h3>
+          <p class="card-desc">Mandala en tonos rojo y naranja sobre fondo bordó. Aprox. 210×140 cm.</p>
+          <span class="card-price">$40.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Mantel Rubí">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+      <article class="card">
+        <div class="card-media">
+          <img src="img/manteles/mantel_bordo_naranja.jpg" alt="Mantel Fénix Bordó" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Mantel Fénix Bordó</h3>
+          <p class="card-desc">Mandala con detalles naranja llameante sobre fondo bordó profundo. Aprox. 210×140 cm.</p>
+          <span class="card-price">$40.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Mantel Fénix Bordó">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+      <article class="card">
+        <div class="card-media">
+          <img src="img/manteles/mantel_azul_pavoreal.jpg" alt="Mantel Pavo Real" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Mantel Pavo Real</h3>
+          <p class="card-desc">Mandala tipo abanico con motivos de pluma. Aprox. 210×140 cm.</p>
+          <span class="card-price">$40.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Mantel Pavo Real">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+      <article class="card">
+        <div class="card-media">
+          <img src="img/manteles/mantel_azul_dorado.jpg" alt="Mantel Añil Dorado" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Mantel Añil Dorado</h3>
+          <p class="card-desc">Mandala paisley en dorado sobre fondo azul añil intenso. Aprox. 210×140 cm.</p>
+          <span class="card-price">$40.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Mantel Añil Dorado">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+      <article class="card">
+        <div class="card-media">
+          <img src="img/manteles/mantel_azul_rojo.jpg" alt="Mantel Azul Cadmio" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3 class="card-name">Mantel Azul Cadmio</h3>
+          <p class="card-desc">Mandala con detalles rojo cadmio sobre azul marino. Aprox. 210×140 cm.</p>
+          <span class="card-price">$40.000</span>
+        </div>
+        <a class="card-cta" href="#" data-producto="Mantel Azul Cadmio">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </article>
+
+
+    </div>
+  </section>
+</main>
+
+<!-- =========== FOOTER =========== -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">TU<span class="accent">·</span>MARCA</div>
+    <p class="footer-text">
+      Piezas artesanales traídas a mano desde India. Los diseños de block printing y matelasseado
+      son hechos uno por uno — pequeñas variaciones son parte de su carácter.
+    </p>
+    <div class="footer-contact">
+      <a href="#" id="footer-wa">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Escribir por WhatsApp
+      </a>
+      <a href="#" id="footer-ig">Instagram</a>
+    </div>
+    <p class="footer-fine">© 2026 · Todos los diseños son piezas únicas artesanales.</p>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="#" class="wa-float" id="wa-float" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<script>
+(function () {
+  const cards = document.querySelectorAll('.card');
+  const imageSets = {
+    palmeras: [
+      'img/bolsos/Bolso-Palmeras1.png',
+      'img/bolsos/Bolso-Palmeras2.jpeg',
+      'img/bolsos/Bolso-Palmeras3.jpeg',
+      'img/bolsos/Bolso-Palmeras4.jpeg'
+    ],
+    kala: [
+      'img/bolsos/Bolso- Kala1.jpeg',
+      'img/bolsos/Bolso- Kala2.jpeg',
+      'img/bolsos/Bolso- Kala3.jpeg'
+    ],
+    gul: [
+      'img/bolsos/Gul1.jpeg',
+      'img/bolsos/Gul2.jpeg',
+      'img/bolsos/Gul3.png'
+    ],
+    gulzar: [
+      'img/bolsos/Gulzar1.jpeg',
+      'img/bolsos/Gulzar2.jpeg'
+    ],
+    laksmi    : [
+      'img/bolsos/Laksmi1.jpeg',
+      'img/bolsos/Laksmi2.jpeg',
+      'img/bolsos/Laksmi3.jpeg'
+    ],
+    japa: [
+      'img/bolsos/Rojo -Flor Hawaii 1.png',
+      'img/bolsos/Rojo -Flor Hawaii 2.jpeg'
+    ],
+    nila: [
+      'img/bolsos/Nila1.jpeg',
+      'img/bolsos/Nila2.jpeg',
+      'img/bolsos/Nila3.jpeg'
+    ],
+    shakti: [
+      'img/bolsos/Shakti1.jpeg',
+      'img/bolsos/Shakti2.jpeg'
+    ],
+    pakshi: [
+      'img/bolsos/Pakshi1.jpeg',
+      'img/bolsos/Pakshi2.jpeg',
+      'img/bolsos/Pakshi3.jpeg'
+    ],
+    indigo: [
+      'img/bolsos/Indigo1.jpeg',
+      'img/bolsos/Indigo2.jpeg',
+      'img/bolsos/Indigo3.jpeg'
+    ],
+    meena: [
+      'img/bolsos/Meena1.jpeg',
+      'img/bolsos/Meena2.jpeg',
+      'img/bolsos/Meena3.jpeg'
+    ],
+    kanya: [
+      'img/bolsos/Kanya1.jpeg',
+      'img/bolsos/Kanya2.jpeg',
+      'img/bolsos/Kanya3.jpeg'
+    ],
+    akash: [
+      'img/bolsos/Akash1.jpeg',
+      'img/bolsos/Akash2.jpeg',
+      'img/bolsos/Akash3.jpeg'
+    ],
+    kavita: [
+      'img/bolsos/Kavita1.jpeg',
+      'img/bolsos/Kavita2.jpeg'    
+    ],
+    baigan: [
+      'img/bolsos/Baigan1.jpeg',
+      'img/bolsos/Baigan2.jpeg'    
+    ]   
+  };
+
+  cards.forEach(function (card) {
+    const media = card.querySelector('.card-media');
+    const existingImg = media && media.querySelector('img');
+    if (!media || !existingImg) return;
+
+    const title = (card.querySelector('.card-name')?.textContent || '').toLowerCase();
+    let images = [existingImg.getAttribute('src')];
+
+    if (title.includes('palmeras')) images = imageSets.palmeras;
+    else if (title.includes('kala')) images = imageSets.kala;
+    else if (title.includes('gulzar')) images = imageSets.gulzar;
+    else if (title.includes('gul')) images = imageSets.gul;
+    else if (title.includes('laksmi')) images = imageSets.laksmi;
+    else if (title.includes('japa')) images = imageSets.japa;
+    else if (title.includes('nila')) images = imageSets.nila;
+    else if (title.includes('shakti')) images = imageSets.shakti;
+    else if (title.includes('pakshi')) images = imageSets.pakshi;
+    else if (title.includes('indigo')) images = imageSets.indigo;
+    else if (title.includes('meena')) images = imageSets.meena;
+    else if (title.includes('kanya')) images = imageSets.kanya;
+    else if (title.includes('akash')) images = imageSets.akash;
+    else if (title.includes('kavita')) images = imageSets.kavita;
+    else if (title.includes('baigan')) images = imageSets.baigan;
+    images = images.slice(0, 4);
+
+    if (images.length <= 1) {
+      existingImg.setAttribute('loading', 'lazy');
+      return;
+    }
+
+    const shell = document.createElement('div');
+    shell.className = 'carousel-shell';
+    shell.setAttribute('data-count', String(images.length));
+
+    const track = document.createElement('div');
+    track.className = 'carousel-track';
+
+    images.forEach(function (src, index) {
+      const slide = document.createElement('div');
+      slide.className = 'carousel-slide';
+      const img = document.createElement('img');
+      img.src = src;
+      img.alt = (card.querySelector('.card-name')?.textContent || 'Producto') + ' - Foto ' + (index + 1);
+      img.loading = 'lazy';
+      slide.appendChild(img);
+      track.appendChild(slide);
+    });
+
+    const prevButton = document.createElement('button');
+    prevButton.type = 'button';
+    prevButton.className = 'carousel-control carousel-control--prev';
+    prevButton.setAttribute('aria-label', 'Foto anterior');
+    prevButton.innerHTML = '←';
+
+    const nextButton = document.createElement('button');
+    nextButton.type = 'button';
+    nextButton.className = 'carousel-control carousel-control--next';
+    nextButton.setAttribute('aria-label', 'Foto siguiente');
+    nextButton.innerHTML = '→';
+
+    const dots = document.createElement('div');
+    dots.className = 'carousel-dots';
+
+    images.forEach(function (_, index) {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'carousel-dot';
+      dot.setAttribute('aria-label', 'Ir a la foto ' + (index + 1));
+      dot.addEventListener('click', function () {
+        activeIndex = index;
+        updateCarousel();
+      });
+      dots.appendChild(dot);
+    });
+
+    shell.appendChild(track);
+    shell.appendChild(prevButton);
+    shell.appendChild(nextButton);
+    shell.appendChild(dots);
+
+    media.innerHTML = '';
+    media.appendChild(shell);
+
+    let activeIndex = 0;
+    function updateCarousel() {
+      track.style.transform = 'translateX(-' + (activeIndex * 100) + '%)';
+      Array.from(dots.children).forEach(function (dot, index) {
+        dot.classList.toggle('is-active', index === activeIndex);
+      });
+    }
+
+    prevButton.addEventListener('click', function () {
+      activeIndex = (activeIndex - 1 + images.length) % images.length;
+      updateCarousel();
+    });
+
+    nextButton.addEventListener('click', function () {
+      activeIndex = (activeIndex + 1) % images.length;
+      updateCarousel();
+    });
+
+    updateCarousel();
+  });
+})();
+</script>
+
+<script>
+// ============================================================
+// CONFIGURACIÓN — EDITA ESTOS DOS VALORES ANTES DE PUBLICAR
+// ============================================================
+const WHATSAPP_NUMERO = "5492494510235";  // ← tu número con código de país, sin + ni espacios
+const INSTAGRAM_USER  = "";                // ← tu usuario de IG sin @, dejá "" si no querés mostrar
+// ============================================================
+
+// Enlaza todos los botones al chat de WhatsApp con mensaje pre-escrito
+document.querySelectorAll('.card-cta').forEach(btn => {
+  btn.addEventListener('click', (e) => {
+    e.preventDefault();
+    const producto = btn.dataset.producto;
+    const msg = encodeURIComponent(`¡Hola! Me interesa el ${producto}. ¿Está disponible?`);
+    window.open(`https://wa.me/${WHATSAPP_NUMERO}?text=${msg}`, '_blank');
+  });
+});
+
+// WhatsApp flotante
+document.getElementById('wa-float').addEventListener('click', (e) => {
+  e.preventDefault();
+  const msg = encodeURIComponent('¡Hola! Quería consultar por los productos.');
+  window.open(`https://wa.me/${WHATSAPP_NUMERO}?text=${msg}`, '_blank');
+});
+
+// Footer WhatsApp
+document.getElementById('footer-wa').addEventListener('click', (e) => {
+  e.preventDefault();
+  const msg = encodeURIComponent('¡Hola! Quería consultar por los productos.');
+  window.open(`https://wa.me/${WHATSAPP_NUMERO}?text=${msg}`, '_blank');
+});
+
+// Footer Instagram (o lo esconde si no hay usuario)
+const ig = document.getElementById('footer-ig');
+if (INSTAGRAM_USER) {
+  ig.href = `https://instagram.com/${INSTAGRAM_USER}`;
+  ig.target = '_blank';
+} else {
+  ig.style.display = 'none';
+}
+</script>
+
+</body>
+</html>
