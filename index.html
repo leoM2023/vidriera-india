@@ -11,16 +11,17 @@
 
 <style>
 :root {
-  --bg: #F5EDD8;              /* papiro tostado cálido */
-  --card: #FFFDF5;            /* marfil */
-  --ink: #2C1A0E;             /* espresso profundo */
-  --ink-soft: #6B4C35;        /* marrón medio */
-  --accent: #D4831A;          /* saffron/cúrcuma */
-  --accent2: #C2185B;         /* magenta hindú */
-  --accent-soft: #F2C07A;     /* saffron claro */
-  --line: #DDD0B0;            /* arena tostada */
+  --bg: #F7EDD2;              /* papiro cálido */
+  --card: #FFFEF7;            /* marfil blanco */
+  --ink: #1E0E04;             /* negro tinta india */
+  --ink-soft: #5C3A1E;        /* marrón cálido */
+  --accent: #E8720C;          /* saffron intenso */
+  --accent2: #D81060;         /* fuchsia vibrante */
+  --accent3: #007A6E;         /* verde pavo real */
+  --accent-soft: #FFB347;     /* naranja dorado */
+  --line: #D9C89A;            /* arena dorada */
   --whatsapp: #25D366;
-  --gold: #B8860B;            /* dorado antiguo */
+  --gold: #C9960C;            /* dorado vivo */
 
   --font-display: 'Playfair Display', 'Fraunces', Georgia, serif;
   --font-serif: 'Fraunces', Georgia, serif;
@@ -40,39 +41,58 @@ body {
   line-height: 1.5;
   font-size: 16px;
   -webkit-font-smoothing: antialiased;
-  /* Textura de papel muy sutil */
+  /* Patrón de fondo tipo tela tejida muy sutil */
   background-image:
-    radial-gradient(ellipse at 20% 50%, rgba(212,131,26,0.04) 0%, transparent 60%),
-    radial-gradient(ellipse at 80% 20%, rgba(194,24,91,0.03) 0%, transparent 50%);
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 28px,
+      rgba(201,150,12,0.07) 28px,
+      rgba(201,150,12,0.07) 29px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 28px,
+      rgba(201,150,12,0.05) 28px,
+      rgba(201,150,12,0.05) 29px
+    );
 }
 
 img { max-width: 100%; display: block; }
 
 /* ============ DIVISOR BLOCK PRINT ============ */
-/* Patrón geométrico inspirado en estampado de bloque */
+/* Franja decorativa multicolor estilo sari */
 .kantha {
-  height: 20px;
+  height: 14px;
   width: 100%;
-  position: relative;
-  overflow: hidden;
-  background-image:
-    /* Rombos pequeños alternados */
-    linear-gradient(45deg,  var(--accent) 25%, transparent 25%),
-    linear-gradient(-45deg, var(--accent) 25%, transparent 25%),
-    linear-gradient(45deg,  transparent 75%, var(--accent) 75%),
-    linear-gradient(-45deg, transparent 75%, var(--accent) 75%);
-  background-size: 10px 10px;
-  background-position: 0 0, 0 5px, 5px -5px, -5px 0px;
-  opacity: 0.18;
+  background: repeating-linear-gradient(
+    to right,
+    var(--accent)   0px,  var(--accent)   18px,
+    var(--gold)     18px, var(--gold)      22px,
+    var(--accent2)  22px, var(--accent2)   40px,
+    var(--gold)     40px, var(--gold)      44px,
+    var(--accent3)  44px, var(--accent3)   62px,
+    var(--gold)     62px, var(--gold)      66px,
+    var(--accent2)  66px, var(--accent2)   84px,
+    var(--gold)     84px, var(--gold)      88px
+  );
+  background-size: 88px 100%;
 }
 
 .kantha--accent {
-  background-image:
-    linear-gradient(45deg,  var(--accent2) 25%, transparent 25%),
-    linear-gradient(-45deg, var(--accent2) 25%, transparent 25%),
-    linear-gradient(45deg,  transparent 75%, var(--accent2) 75%),
-    linear-gradient(-45deg, transparent 75%, var(--accent2) 75%);
-  opacity: 0.15;
+  background: repeating-linear-gradient(
+    to right,
+    var(--accent2)  0px,  var(--accent2)   18px,
+    var(--gold)     18px, var(--gold)       22px,
+    var(--accent3)  22px, var(--accent3)    40px,
+    var(--gold)     40px, var(--gold)       44px,
+    var(--accent)   44px, var(--accent)     62px,
+    var(--gold)     62px, var(--gold)       66px,
+    var(--accent3)  66px, var(--accent3)    84px,
+    var(--gold)     84px, var(--gold)       88px
+  );
+  background-size: 88px 100%;
 }
 
 /* ============ HEADER / HERO ============ */
@@ -84,20 +104,24 @@ header {
   overflow: hidden;
 }
 
-/* Franja decorativa superior con patrón geométrico */
+/* Franja decorativa superior — estilo borde de sari */
 header::before {
   content: '';
   display: block;
-  height: 8px;
+  height: 12px;
   width: 100%;
-  background-image:
-    linear-gradient(to right,
-      var(--accent) 0, var(--accent) 8px,
-      var(--accent2) 8px, var(--accent2) 16px,
-      var(--accent-soft) 16px, var(--accent-soft) 24px,
-      var(--accent2) 24px, var(--accent2) 32px);
-  background-size: 32px 100%;
-  background-repeat: repeat-x;
+  background: repeating-linear-gradient(
+    to right,
+    var(--accent)   0px,  var(--accent)   18px,
+    var(--gold)     18px, var(--gold)      22px,
+    var(--accent2)  22px, var(--accent2)   40px,
+    var(--gold)     40px, var(--gold)      44px,
+    var(--accent3)  44px, var(--accent3)   62px,
+    var(--gold)     62px, var(--gold)      66px,
+    var(--accent2)  66px, var(--accent2)   84px,
+    var(--gold)     84px, var(--gold)      88px
+  );
+  background-size: 88px 100%;
 }
 
 .header-inner {
@@ -187,16 +211,20 @@ header::before {
 header::after {
   content: '';
   display: block;
-  height: 8px;
+  height: 12px;
   width: 100%;
-  background-image:
-    linear-gradient(to right,
-      var(--accent-soft) 0, var(--accent-soft) 8px,
-      var(--accent2) 8px, var(--accent2) 16px,
-      var(--accent) 16px, var(--accent) 24px,
-      var(--accent2) 24px, var(--accent2) 32px);
-  background-size: 32px 100%;
-  background-repeat: repeat-x;
+  background: repeating-linear-gradient(
+    to right,
+    var(--accent3)  0px,  var(--accent3)   18px,
+    var(--gold)     18px, var(--gold)       22px,
+    var(--accent)   22px, var(--accent)     40px,
+    var(--gold)     40px, var(--gold)       44px,
+    var(--accent2)  44px, var(--accent2)    62px,
+    var(--gold)     62px, var(--gold)       66px,
+    var(--accent)   66px, var(--accent)     84px,
+    var(--gold)     84px, var(--gold)       88px
+  );
+  background-size: 88px 100%;
 }
 
 /* ============ SECTIONS ============ */
@@ -220,15 +248,15 @@ section {
   position: relative;
 }
 
-/* Acento dorado bajo el título de sección */
+/* Acento bajo el título de sección — franja tricolor */
 .section-head::after {
   content: '';
   position: absolute;
   bottom: -2px;
   left: 0;
-  width: 60px;
-  height: 2px;
-  background: var(--accent);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(to right, var(--accent) 33%, var(--gold) 33% 66%, var(--accent2) 66%);
 }
 
 .section-number {
@@ -281,13 +309,21 @@ section {
   box-shadow: 0 2px 8px rgba(44,26,14,0.06);
 }
 
-/* Borde ornamental superior de la card */
+/* Borde ornamental superior de la card — franja tipo block print */
 .card::before {
   content: '';
   display: block;
-  height: 3px;
-  background: linear-gradient(to right, var(--accent), var(--accent2), var(--accent));
-  opacity: 0.7;
+  height: 5px;
+  background: repeating-linear-gradient(
+    to right,
+    var(--accent)  0px, var(--accent)  10px,
+    var(--gold)    10px, var(--gold)   12px,
+    var(--accent2) 12px, var(--accent2) 22px,
+    var(--gold)    22px, var(--gold)   24px,
+    var(--accent3) 24px, var(--accent3) 34px,
+    var(--gold)    34px, var(--gold)   36px
+  );
+  background-size: 36px 100%;
 }
 
 .card:hover {
@@ -468,15 +504,19 @@ footer {
 footer::before {
   content: '';
   display: block;
-  height: 8px;
-  background-image:
-    linear-gradient(to right,
-      var(--accent) 0, var(--accent) 8px,
-      var(--accent2) 8px, var(--accent2) 16px,
-      var(--accent-soft) 16px, var(--accent-soft) 24px,
-      var(--accent2) 24px, var(--accent2) 32px);
-  background-size: 32px 100%;
-  background-repeat: repeat-x;
+  height: 12px;
+  background: repeating-linear-gradient(
+    to right,
+    var(--accent)   0px,  var(--accent)   18px,
+    var(--gold)     18px, var(--gold)      22px,
+    var(--accent2)  22px, var(--accent2)   40px,
+    var(--gold)     40px, var(--gold)      44px,
+    var(--accent3)  44px, var(--accent3)   62px,
+    var(--gold)     62px, var(--gold)      66px,
+    var(--accent2)  66px, var(--accent2)   84px,
+    var(--gold)     84px, var(--gold)      88px
+  );
+  background-size: 88px 100%;
 }
 
 .footer-inner {
